@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AI Tool Atlas is an independent guide to AI tools, providing honest comparisons of AI writing, coding, automation, video, chatbot, and other generative AI software. The site curates verifiable capabilities, avoids unconfirmed pricing, and aims to help users select the right AI solutions for their needs.
+AI Tool Atlas is an independent guide to AI tools, offering honest, verifiable comparisons across a wide range of generative AI software including writing assistants, coding helpers, video creators, chatbots, and automation platforms. The site curates capabilities based on confirmed data, avoids speculative pricing, and helps users make informed decisions about the best AI solutions for their specific needs and workflows.
 
 **Areas:** AI Tools · Comparison · Guide · Independent · Technology
 
@@ -72,15 +72,104 @@ AI Tool Atlas is an independent guide to AI tools, providing honest comparisons 
 
 Everything profiled for AI Tool Atlas is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aitoolatlas-io/](https://apis.io/providers/aitoolatlas-io/)** — or go straight to one of the APIs or properties below.
 
+### APIs (4)
+
+- [AI Tool Atlas Ai Prices.json API](https://apis.io/apis/aitoolatlas-io/aitoolatlas-io-ai-prices-json-api/) — The Ai Prices.json API from AI Tool Atlas, for ai prices.json.
+- [AI Tool Atlas AI Tool Atlas Data API](https://apis.io/apis/aitoolatlas-io/aitoolatlas-io-ai-tool-atlas-data-api-api/) — The AI Tool Atlas Data API API from AI Tool Atlas, for ai tool atlas data api.
+- [AI Tool Atlas Data API](https://apis.io/apis/aitoolatlas-io/aitoolatlas-io-data-api/) — The Data API from AI Tool Atlas, for data.
+- [AI Tool Atlas Index.json API](https://apis.io/apis/aitoolatlas-io/aitoolatlas-io-index-json-api/) — The Index.json API from AI Tool Atlas, for index.json.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AI Tool Atlas Agentic Access](https://apis.io/agentic-access/aitoolatlas-io/aitoolatlas-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aitoolatlas Io Context](https://apis.io/jsonld/aitoolatlas-io/aitoolatlas-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AI Tool Atlas API Rules](https://apis.io/rules/aitoolatlas-io/aitoolatlas-io-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AI Tool Atlas Domain Security](https://apis.io/security/aitoolatlas-io/aitoolatlas-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AI Tool Atlas Plans Pricing](https://apis.io/plans/aitoolatlas-io/aitoolatlas-io-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://aitoolatlas.io/)
+- [Documentation](https://aitoolatlas.io/guides/)
+- [API reference](https://aitoolatlas.io/llms.txt)
+- [Terms of service](https://aitoolatlas.io/terms/)
+- [Privacy policy](https://aitoolatlas.io/privacy/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/aitoolatlas-io/](https://apis.io/providers/aitoolatlas-io/).
+**Kin Score 40.9** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 51.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 40.0 |
+
+**Agent readiness 25.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aitoolatlas-io/](https://apis.io/providers/aitoolatlas-io/).
 
 ## How this profile is made
 
